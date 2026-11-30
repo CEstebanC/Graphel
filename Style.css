@@ -1,0 +1,273 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+}
+
+.contenedor {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+}
+
+header {
+  background-color: #24282b;
+  color: #ffffff;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  border-bottom: 3px solid #1293d4;
+}
+
+.logo {
+  float: left;
+}
+
+.logo a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #1293d4;
+}
+
+nav {
+  float: right;
+  margin-top: 5px;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  display: inline;
+  margin-left: 25px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav a.activo {
+  color: #1293d4;
+}
+
+.banner {
+  min-height: 360px;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.banner h1 {
+  margin-top: 110px;
+  margin-bottom: 12px;
+  font-size: 46px;
+}
+
+.banner p {
+  font-size: 18px;
+  width: 70%;
+  margin: auto;
+}
+
+.boletin {
+  background-color: #24282b;
+  color: #ffffff;
+  padding: 18px 0;
+}
+
+.boletin h2 {
+  float: left;
+  margin: 4px 0 0 0;
+  font-size: 20px;
+}
+
+.boletin form {
+  float: right;
+}
+
+.boletin input[type="email"] {
+  padding: 7px 10px;
+  width: 230px;
+  border: none;
+  font-size: 13px;
+}
+
+.boletin button {
+  padding: 7px 16px;
+  background-color: #e8491d;
+  color: #ffffff;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cajas {
+  padding: 35px 0;
+  text-align: center;
+}
+
+.caja {
+  float: left;
+  width: 33.33%;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.caja img {
+  width: 90px;
+  height: 90px;
+}
+
+.caja h3 {
+  margin-top: 14px;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.caja p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #555555;
+}
+
+.principal {
+  padding: 25px 0 40px 0;
+}
+
+.columna-principal {
+  float: left;
+  width: 65%;
+  box-sizing: border-box;
+  padding-right: 25px;
+}
+
+.barra-lateral {
+  float: right;
+  width: 32%;
+  box-sizing: border-box;
+}
+
+.columna-principal h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.columna-principal p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.caja-oscura {
+  background-color: #35424a;
+  color: #ffffff;
+  padding: 18px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.barra-lateral .caja-oscura {
+  margin-top: 25px;
+}
+
+.caja-oscura h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.caja-oscura p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.imagen-nosotros {
+  width: 100%;
+  margin-top: 10px;
+  display: block;
+}
+
+.servicio {
+  background-color: #e6e6e6;
+  border: 1px solid #cccccc;
+  padding: 18px;
+  margin-bottom: 12px;
+}
+
+.servicio h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+.servicio p {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+.servicio .precio {
+  margin-bottom: 0;
+}
+
+.formulario-contacto label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto input[type="tel"],
+.formulario-contacto textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999999;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+}
+
+.formulario-contacto button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background-color: #e8491d;
+  color: #ffffff;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.imagen-mapa {
+  width: 100%;
+  margin-top: 15px;
+  display: block;
+}
+
+footer {
+  background-color: #1293d4;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 20px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
